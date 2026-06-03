@@ -1,34 +1,11 @@
-# 🍱 Smart Meal Distribution API
+# Smart Meal (EMBEGE) Distribution API
 
 Mock API untuk latihan **LKS SMK Jawa Barat 2026**  
 Tema: *IT Software Solution for Business — Smart Meal Distribution System*
 
 ---
 
-## 🚀 Cara Deploy ke Railway (Gratis)
-
-1. **Push ke GitHub:**
-   ```bash
-   git init
-   git add .
-   git commit -m "first commit"
-   git branch -M main
-   git remote add origin https://github.com/USERNAME/smart-meal-api.git
-   git push -u origin main
-   ```
-
-2. **Buka [railway.app](https://railway.app)** → Login dengan GitHub
-
-3. **New Project → Deploy from GitHub Repo** → pilih repo ini
-
-4. Railway otomatis detect Node.js dan langsung deploy!
-
-5. Setelah deploy, Railway kasih URL seperti:  
-   `https://smart-meal-api-production.up.railway.app`
-
----
-
-## 🔐 Akun Latihan
+## Akun Latihan
 
 | Username | Password | Supplier |
 |----------|----------|----------|
@@ -37,7 +14,7 @@ Tema: *IT Software Solution for Business — Smart Meal Distribution System*
 
 ---
 
-## 📡 Dokumentasi Endpoint
+## Dokumentasi Endpoint
 
 ### Base URL
 ```
@@ -177,19 +154,7 @@ Content-Type: application/json
 
 ---
 
-## ⚠️ Catatan Penting untuk Peserta LKS
-
-Sesuai kisi-kisi, request API di Android **WAJIB** menggunakan:
-- `HttpURLConnection`
-- `URL`
-- `InputStream` / `OutputStream`
-- `JSONObject` / `JSONArray`
-
-**DILARANG** menggunakan: Retrofit, Volley, OkHttp, Ktor, dll.
-
----
-
-## 💻 Menjalankan Lokal
+## Run Lokal
 
 ```bash
 npm install
