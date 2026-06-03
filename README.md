@@ -20,7 +20,6 @@ Tema: *IT Software Solution for Business — Smart Meal Distribution System*
 ```
 http://localhost:3000
 ```
-*(Ganti dengan URL Railway setelah deploy)*
 
 ---
 
